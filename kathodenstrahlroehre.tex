@@ -1,0 +1,82 @@
+\documentclass[en,navbaroff]{sdqbeamer}
+%compiles with lualatex
+\titleimage{boosterBanner}
+%\groupname{}
+\grouplogo{KARA}
+\title[]{Workshop: Mini-Beschleuniger}
+\subtitle{Science Camp Teilchen- und Astrophysik 2025} 
+\author[Marvin Noll]{\textbf{M. Noll} und das IBPT-Team}
+\date[24.08.25]{24.08.2025}
+
+%Literatur 
+\usepackage[citestyle=authoryear,bibstyle=numeric,hyperref,backend=biber]{biblatex}
+\addbibresource{lit.bib}
+\bibhang1em
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\sisetup{detect-all = true, detect-family = true}
+\usepackage{graphicx}
+\sisetup{range-phrase=...}
+\usepackage{tikz}
+\usetikzlibrary{external}
+\tikzexternalize[optimize=false,prefix=tikz/]
+\usepackage{tikzscale}
+\usepackage{pgfgantt}
+\usepackage{soul}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usepackage{tikzscale}
+\usepackage[european]{circuitikz}
+\usepackage{animate}
+\usepgfplotslibrary{fillbetween}
+\usepgfplotslibrary{groupplots}
+\usepackage{subcaption}
+
+
+
+\begin{document}
+\KITtitleframe
+%\begin{frame}[t]{Agenda}
+%\tableofcontents[hideallsubsections]
+%\end{frame}
+
+
+\section{KARA}
+\begin{frame}[t]{Kathodenstrahlröhre - ein Mini-Beschleuniger}
+	\begin{columns}[T]
+		\begin{column}{0.45\textwidth}
+			\includegraphics[width=0.99\linewidth]{img/kweb.jpg}
+		\end{column}
+		\begin{column}{0.45\textwidth}
+			\textbf{Kathodenstrahlröhre}
+			\vspace{4ex}
+			
+			\begin{itemize}
+				\item "Alter Fernseher"
+				\item Erzeugt freie Elektronen
+				\item Beschleunigt diese auf Leuchtschirm
+				\item Strahlführung magnetisch/elektrostatisch
+				\item Fokus elektro-statisch
+			\end{itemize}
+		\end{column}
+	\end{columns}
+	 
+\end{frame}
+
+\begin{frame}[t]{Aufgaben im Workshop}
+	\begin{itemize}
+		\item Aufbau des Mini-Beschleunigers aus den Einzelkomponenten 
+		\item Charakterisierung der Luftspulen
+		\item Berechnen und Messen der magnetischen Ablenkung
+		\item Berechnen und Messen der elektrischen Ablenkung
+		\item Betrieb als Oszilloskop
+	\end{itemize}
+\end{frame}
+
+
+
+\end{document}

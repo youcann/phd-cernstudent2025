@@ -1,0 +1,157 @@
+\documentclass[10pt,a4paper,noendnumber=true]{scrartcl}
+%german umlauts and localization
+\usepackage[ngerman]{babel}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+\usepackage{geometry}
+\geometry{
+	a4paper,
+	total={170mm,257mm},
+	left=20mm,
+	top=20mm,
+}
+
+%figures etc.
+\usepackage[]{graphicx}
+\usepackage{standalone} %externalize files for faster compilation
+\usepackage{float}
+
+%mathematical symbols
+\usepackage{latexsym} % special symbols 
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{textcomp} % supports the Text Companion fonts, which provide many text symbols (such as baht, bullet, copyright, musicalnote, onequarter, section, and yen)
+%fonts:
+%\usepackage{txfonts}  %supplies virtual text roman fonts using Adobe Times % needs to be loaded AFTER amsmath (because otherwise \iint is defined twice)
+\usepackage{mathrsfs}  % for script-like fonts in math mode
+\usepackage{nicefrac} % nice fracs in text
+
+%tables
+\usepackage{tabularx}
+
+%units
+\usepackage{siunitx}
+
+\usepackage{bbding}
+
+%tikz
+\usepackage{tikz}
+\usepackage{tikzscale}
+\usepackage{pgfplots} 
+\usepackage{pgfgantt}
+\usepackage{pdflscape}
+\usepackage[european]{circuitikz}
+\pgfplotsset{compat=newest} 
+\pgfplotsset{plot coordinates/math parser=false}
+\usetikzlibrary{shapes.geometric}
+\usetikzlibrary{arrows.meta}
+\usetikzlibrary{arrows}
+\usetikzlibrary{shapes.symbols,shadows}
+
+%bib stuff
+\usepackage[draft = false,unicode,hidelinks]{hyperref}
+\urlstyle{same}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=ieee]{biblatex}
+%\addbibresource{bib.bib}
+
+% gescheiter Abstand nach paragraph
+\newcommand{\properparagraph}[1]{\paragraph{\textcolor{Emerald}{#1}}\mbox{}\\}
+\usepackage[parfill]{parskip}
+
+% für die Auflistung von Vor- und Nachteilen in itemize-Umgebung
+\newcommand\pro{\item[$+$]}
+\newcommand\con{\item[$-$]}
+
+%nice row vector
+\newcommand{\rvect}[1]{\begin{bmatrix} #1 \end{bmatrix}}
+
+%align multi pgfplots
+\pgfplotsset{yticklabel style={text width=3em,align=right}}
+
+\usetikzlibrary{external}
+\tikzexternalize[optimize=false,prefix=tikz/] % activate!
+
+\usepackage{subfig}
+%\renewcommand{\arraystretch}{1.6}
+
+\newcommand{\myheader}{\begin{tabularx}{\textwidth}{X p{0.4\textwidth}}
+\vspace{-10pt}\includegraphics[height=0.12\textwidth]{kit} & \textbf{Institut für Beschleunigerphysik
+und Technologie (IBPT)}\newline Marvin Noll\newline \Envelope\;\;\url{marvin-dennis.noll@kit.edu}\newline\Phone\;0721\;608\;28492\\
+\end{tabularx}\\[2ex]}
+
+\newcommand{\mysig}{Karlsruhe, \today \\[1ex]
+\includegraphics[width=0.2\textwidth]{sig}\\[-0.2ex]
+(Marvin Noll)
+}
+
+\newcommand{\ok}[1]{\textcolor{green!50!black}{#1}}
+\newcommand{\nok}[1]{\textcolor{red!50!black}{#1}}
+\usepackage{wasysym}
+
+\sisetup{range-phrase=\,...\,} 
+
+\begin{document}
+\myheader
+{\centering\textbf{\Huge Workshop: Mini-Beschleuniger}\\[-0.2cm]}
+
+\section{Aufbau}
+\begin{enumerate}
+	\item Wie funktioniert eine Kathodenstrahlröhre grundlegend?
+	\item Baue die Kathodenstrahlröhre mit Netzteil und allen benötigten Kabeln auf
+	\item Funktioniert die Heizung?
+	\item Funktioniert die Anodenspannung?
+	\item Lässt sich der Strahl fokussieren?
+\end{enumerate}
+
+\section{Charakterisierung der Luftspulen}
+Die vier Spulen sind mit \SI{0.6}{\mm} Kupferlackdraht gewickelt.
+\begin{enumerate}
+	\item Wie viele Wicklungen sind auf einer Spule?
+	\item Welchen Widerstand hat der gesamte Draht?
+	\item Welcher Strom fließt bei einer Spannung von \SI{2}{\volt}?
+	\item Wie groß ist das erzeugte $B$-Feld? Wo ist es so groß?
+	\item Messe das $B$-Feld in der Umgebung einer Spule bei \SI{2}{\volt}.
+	\item Vergleiche mit einem Permanentmagnet und dem Magnetfeld der Erde.
+	\item Wie verhalten sich zwei Spulen mit gleichem Strom zueinander? Zwei Möglichkeiten. Zeichne die Feldlinien.
+	\item Messe das $B$-Feld einer Dipolanordnung mit Abstand wie an der Röhre.
+\end{enumerate}
+
+\section{Berechnung und Messung der magnetischen Ablenkung}
+\begin{enumerate}
+	\item Wie groß sollte die Ablenkung des Elektronenstrahls durch den Dipol sein?
+	\item Messe diese für verschiedene Spannungen an den Spulen und erstelle ein Diagramm.
+	\item Was können mögliche Fehlerquellen sein?
+\end{enumerate}
+
+\section{Berechnung und Messung der elektrischen Ablenkung}
+\begin{enumerate}
+	\item Wie werden Elektronen in einem elektrischen Feld abgelenkt?
+	\item Berechne die Ablenkung für die Geometrie der Kathodenstrahlröhrenablenkplatten.
+	\item Messe die Ablenkung.
+	\item Was können mögliche Fehlerquellen sein?
+\end{enumerate}
+
+\newpage
+\section{Betrieb als Oszilloskop}
+\begin{enumerate}
+	\item Wie funktioniert ein Oszilloskop?
+	\item Wie unterscheidet sich das von einem Röhrenfernseher?
+	\item Verkabele den Aufbau als Oszilloskop.
+	\item Was fehlt, um tatsächlich Messungen durchzuführen?
+\end{enumerate}
+
+\section{Zusatz: Quadrupol}
+\begin{enumerate}
+	\item Baue einen Quadrupol auf.
+	\item Was macht ein Quadrupol im Unterschied zum Dipol?
+	\item Messe die Abhängigkeit vom $B$-Feld vom Abstand der Strahlachse.
+\end{enumerate}
+
+
+
+
+
+\end{document}
+

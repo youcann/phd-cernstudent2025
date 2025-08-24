@@ -1,0 +1,9 @@
+[0] Config.pm:306> INFO - This is Biber 2.18
+[0] Config.pm:309> INFO - Logfile is 'dpg25.blg'
+[32] biber:340> INFO - === Mo Mär 24, 2025, 14:15:17
+[40] Biber.pm:418> INFO - Reading 'dpg25.bcf'
+[74] Biber.pm:978> INFO - Found 0 citekeys in bib section 0
+[81] bbl.pm:654> INFO - Writing 'dpg25.bbl' with encoding 'UTF-8'
+[81] bbl.pm:757> INFO - Output to dpg25.bbl
+[81] Biber.pm:130> WARN - The file 'dpg25.bcf' does not contain any citations!
+[81] Biber.pm:132> INFO - WARNINGS: 1
